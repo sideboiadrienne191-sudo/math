@@ -1,0 +1,6 @@
+{
+  "name": "小学生数学知识点提前学",
+  "description": "专为小学生设计的数学知识模块提前学习系统。包含数与代数、图形与几何、统计与概率、综合与实践四大核心部分，支持三级大纲折叠搜索、学情统计与导出未学知识点课程表。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
